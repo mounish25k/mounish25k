@@ -18,8 +18,8 @@ Python · SQL · FastAPI · REST APIs · PostgreSQL · Snowflake · AWS · Docke
 
 ## Current flagship project
 
-### EverydayAI
-An open-source learning and prototyping initiative exploring practical AI assistants for everyday life.
+### [EverydayAI](https://github.com/mounish25k/hai-world)
+An open-source learning and prototyping initiative exploring practical AI assistants for everyday life. The public repository now contains the initial Claude-powered grocery-planning API, tests, CI, and contributor documentation.
 
 The initial roadmap:
 1. Grocery assistant — user-controlled lists, pantry tracking, meal planning, and recipe suggestions.
