@@ -1,6 +1,6 @@
 # Hi, I'm Mounish Kosanam 👋
 
-**Data Engineer · Business Systems Analyst · AI Application Builder · Open-Source Learner**
+**Data Engineer · Business Systems Analyst · AI Application Builder · Open-Source Project Builder**
 
 I build data-driven systems and explore how AI can make everyday tasks simpler, more useful, and more accessible.
 
@@ -18,8 +18,8 @@ Python · SQL · FastAPI · REST APIs · PostgreSQL · Snowflake · AWS · Docke
 
 ## Current flagship project
 
-### [EverydayAI](https://github.com/mounish25k/hai-world)
-An open-source learning and prototyping initiative exploring practical AI assistants for everyday life. The public repository now contains the initial Claude-powered grocery-planning API, tests, CI, and contributor documentation.
+### [EverydayAI](https://github.com/mounish25k/everyday-ai)
+An open-source learning and prototyping initiative exploring practical AI assistants for everyday life. The public repository contains an early Claude-powered grocery-planning API, automated tests, CI, architecture documentation, and contributor guidance. Finance and smart-home capabilities remain planned research areas.
 
 The initial roadmap:
 1. Grocery assistant — user-controlled lists, pantry tracking, meal planning, and recipe suggestions.
@@ -27,6 +27,10 @@ The initial roadmap:
 3. Smart-home assistant — integrations and automation concepts with explicit user control.
 
 The project is in its early foundation stage. Features, adoption, and community impact will be documented as they are built and validated.
+
+## Open-source goals
+
+I am building in public, learning from maintainers, and aiming to contribute useful documentation, tests, bug fixes, and features to projects beyond my own.
 
 ## How I like to work
 
